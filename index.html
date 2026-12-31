@@ -1,0 +1,405 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Chotaa Kida ♡</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #fff0f3;
+    color: #754451;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #ffe1e9, #fff5f5, #f8dce8);
+}
+
+.heart {
+    font-size: 45px;
+    margin-bottom: 18px;
+    animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+h1 {
+    font-size: clamp(34px, 7vw, 55px);
+    color: #a34f69;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+button {
+    background: #c87591;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #c8759150;
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+button:hover {
+    background: #a34f69;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 20px;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #a34f69;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.photo {
+    background: white;
+    padding: 12px 12px 20px;
+    width: min(280px, 90vw);
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #9b52651c;
+    transform: rotate(-1deg);
+    transition: 0.3s;
+}
+
+.photo:nth-child(2) {
+    transform: rotate(1.5deg);
+}
+
+.photo:hover {
+    transform: rotate(0deg) translateY(-6px);
+}
+
+.photo-area {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f8dce8;
+}
+
+.photo-area img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.caption {
+    margin-top: 15px;
+    font-size: 17px;
+    color: #96556a;
+}
+
+.letter-section {
+    background: #fff8f8;
+    padding: 75px 20px;
+}
+
+.letter {
+    display: none;
+    max-width: 760px;
+    margin: 35px auto 0;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #9b52651c;
+    text-align: left;
+    font-size: 17px;
+    line-height: 2;
+    white-space: pre-wrap;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.closing {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #f8dce8, #fff0f3);
+}
+
+.closing h2 {
+    color: #a34f69;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.closing p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.final-message {
+    display: none;
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 25px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #9b52651c;
+    font-size: 17px;
+    line-height: 2;
+    white-space: pre-line;
+    animation: appear 1s ease;
+}
+
+footer {
+    padding: 22px;
+    background: #a34f69;
+    color: white;
+    font-size: 14px;
+}
+
+/* FLOATING HEARTS */
+.floating-heart {
+    position: fixed;
+    bottom: -30px;
+    z-index: 10;
+    pointer-events: none;
+    color: #d88aa3;
+    animation: floatUp 7s linear forwards;
+    opacity: 0.7;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: 0.7;
+    }
+    85% {
+        opacity: 0.6;
+    }
+    100% {
+        transform: translateY(-110vh) rotate(35deg);
+        opacity: 0;
+    }
+}
+
+.sparkle {
+    color: #c87591;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.3; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 600px) {
+    .letter {
+        padding: 22px;
+        font-size: 16px;
+    }
+
+    .photo-area {
+        height: 300px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- WELCOME SCREEN -->
+<div class="hero">
+    <div class="heart">♡</div>
+    <h1>For My Chotaa Kida</h1>
+    <p>
+        A little something for someone<br>
+        who means a little too much to me. ♡
+    </p>
+    <button onclick="openGift()">Open Your Little Surprise ♡</button>
+</div>
+
+<!-- MEMORIES -->
+<section>
+    <h2 class="section-title">Our Little Memories <span class="sparkle">✧</span></h2>
+    <p class="subtitle">Some memories worth keeping forever.</p>
+
+    <div class="gallery">
+
+        <div class="photo">
+            <div class="photo-area">
+                <img src="images/memory1.jpeg" alt="Our first memory">
+            </div>
+            <div class="caption">A little memory ♡</div>
+        </div>
+
+        <div class="photo">
+            <div class="photo-area">
+                <img src="images/memory2.jpeg" alt="Our second memory">
+            </div>
+            <div class="caption">Us being us ♡</div>
+        </div>
+
+        <div class="photo">
+            <div class="photo-area">
+                <img src="images/memory3.jpeg" alt="Our third memory">
+            </div>
+            <div class="caption">One to remember ♡</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- YOUR LETTER -->
+<section class="letter-section" id="myLetter">
+
+    <h2 class="section-title">A Letter For You ♡</h2>
+    <p class="subtitle">Something I don't always say out loud...</p>
+
+    <button id="letterButton" onclick="showLetter()">
+        Read Your Letter ♡
+    </button>
+
+    <div class="letter" id="letterContent">Dear Chotaa Kida,
+
+I don't know kaise start kru ky kahu aur kaise express kru bhyii bdi gandi hu m apne feelings express krne k mamle m nahi smjh aata ky kahu kaise smjhau ya btau ki tu kitna matter krti h mere liye..I know m kabhi bolti nahi aur binn bole tuze kaise pta lgega ki tu matter krti h bhyii..Teri smile, teri sadness, tera hurt sab matter krta h muze sab jaana h tere baare m tu kiste khush hoti h kis chiz se udaas aur agar tu hurt ho toh uss hurt ko dur kar pau..tuze hasa pau sb matter krta h..aur tere purane doston par gussa aata h jo tuze smjh ni paye..Teri value ni kr paye..unhe ni pta unhone ky khoya h ky mst dost thi unke pass khairr ab mere pass h..muze voh bilkul ni psnd tere aage kuch kehti ni m unhe par bhut gussa aata h jab tu unke wajh se sad hoti mnn krta h jaake chaar gaaliyan de du par nahi kar skti..tere dost the hai..par m itna keh skti hu m puri koshish krungi tuze kabhi hurt na krne ki..aur glti se kabhi kru na jor ka thappad maar dio chalega muze pura haq h tuze mujhpe..aur haa mt soche kr ki m hmesha hi sab chupati hu tuzse nahi chupati..aur vaise jealousy cute lgti h teri mnn krta h chidau par bhaari pdd jaega merpe isliye chote don k aage chup ho jaati hu.. Happy New year mein chahti hu tuze life m sab best mile..sbse pyaara mile aur tu hmesha hasti rahe Khush rahe y saal tere liye best se bestest rahe aur y hi kuu sab saal best rahe..tuze jaise dost chahiye tuze milenge dekhiyo der se mili chiz na sabse best chiz hoti h..aur tu best ki hi hakdar hai..
+
+Happy New year
+
+Teri Maww..ki taraf se dher saara pyaar ♡</div>
+
+</section>
+
+<!-- FINAL SURPRISE -->
+<div class="closing">
+    <h2>One Last Thing... ♡</h2>
+    <p>
+        Keep smiling, keep being you,<br>
+        and never forget how special you are.<br>
+        Here's to many more memories together. ♡
+    </p>
+
+    <br><br>
+
+    <button onclick="showFinalMessage()">
+        One Last Surprise ♡
+    </button>
+
+    <div class="final-message" id="finalMessage">
+Bas itna yaad rakhna...
+
+Tu matter karti hai, bohot zyada.
+Aur chahe kitna bhi suna du,
+tere liye hamesha yahin rahungi.
+
+Khush rehna, pagal.
+Teri Maww ki taraf se dher saara pyaar. ♡
+    </div>
+
+    <div class="heart">♡</div>
+</div>
+
+<footer>
+    Made with lots of love, just for you ♡
+</footer>
+
+<script>
+function openGift() {
+    document.getElementById("myLetter").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function showLetter() {
+    const letter = document.getElementById("letterContent");
+    const button = document.getElementById("letterButton");
+
+    letter.style.display = "block";
+    button.style.display = "none";
+
+    setTimeout(function() {
+        letter.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }, 100);
+}
+
+function showFinalMessage() {
+    const message = document.getElementById("finalMessage");
+    message.style.display = "block";
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+/* GENTLE FLOATING HEARTS */
+function createHeart() {
+    const heart = document.createElement("span");
+    heart.className = "floating-heart";
+    heart.innerHTML = Math.random() > 0.5 ? "♡" : "♥";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (12 + Math.random() * 16) + "px";
+    heart.style.animationDuration = (6 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(function() {
+        heart.remove();
+    }, 10000);
+}
+
+setInterval(createHeart, 1600);
+</script>
+
+</body>
+</html>
